@@ -81,3 +81,9 @@ Tested against n8n 1.x. Needs Node.js 20.15 or newer, which is what n8n itself r
 ## License
 
 [MIT](LICENSE)
+
+---
+
+## About ICT Innovations
+
+[ICT Innovations](https://ictinnovations.com/?utm_source=github&utm_medium=referral&utm_campaign=oss&utm_content=n8n-nodes-ictbroadcast) has been building open source telephony and business software since 2005, including ICTCore, ICTFax, ICTPBX, ICTDialer, ICTHospital and ICTSchool. Installation, support and commercial editions are available for most projects. See the full list at [ictinnovations.com/projects](https://ictinnovations.com/projects/?utm_source=github&utm_medium=referral&utm_campaign=oss&utm_content=n8n-nodes-ictbroadcast).
